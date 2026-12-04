@@ -15,3 +15,10 @@
 .desktop-icons > .icon-tile {
   pointer-events: auto;
 }
+
+/* Under the drag-select rectangle (SelectionMarquee): the same blue box as a
+   selected icon, but only while the drag lasts — it selects nothing. */
+.desktop-icons > .icon-tile[data-marquee] {
+  background: rgba(76, 194, 255, 0.28);
+  border-color: rgba(76, 194, 255, 0.7);
+}

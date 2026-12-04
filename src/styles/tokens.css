@@ -70,6 +70,10 @@
   --select-bg: #cce8ff;
   --select-border: #99d1ff;
   --select-bg-inactive: #d9d9d9;
+  /* The drag-select rectangle on the wallpaper: Windows' default Hilight
+     (0 120 215) for the border, HotTrackingColor (0 102 204) for the fill. */
+  --marquee-border: rgb(0, 120, 215);
+  --marquee-fill: rgba(0, 102, 204, 0.3);
 
   /* ---------- Window chrome ---------- */
   --win-bg: #b5b6b4;

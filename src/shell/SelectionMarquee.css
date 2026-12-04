@@ -1,0 +1,22 @@
+/* The wallpaper above the taskbar: the rectangle is clamped to this box.
+   Above the desktop icons, below every window, as in Windows. */
+.selection-marquee-area {
+  position: absolute;
+  inset: 0 0 var(--taskbar-height) 0;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.selection-marquee {
+  position: absolute;
+  top: 0;
+  left: 0;
+  box-sizing: border-box;
+  border: 1px solid var(--marquee-border);
+  background: var(--marquee-fill);
+}
+
+/* Dragging across a window must not select its text. */
+.desktop--marquee-dragging {
+  user-select: none;
+}

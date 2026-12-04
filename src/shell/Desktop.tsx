@@ -1,6 +1,7 @@
 import { useCallback, useState } from "react";
 import background from "../assets/background.webp";
 import DesktopIcons from "./DesktopIcons/DesktopIcons";
+import SelectionMarquee from "./SelectionMarquee";
 import NetworkFlyout from "./NetworkFlyout/NetworkFlyout";
 import StartMenu from "./StartMenu/StartMenu";
 import Taskbar from "./Taskbar/Taskbar";
@@ -34,6 +35,7 @@ function Desktop() {
       }}
     >
       <DesktopIcons />
+      <SelectionMarquee />
       <WindowsLayer />
       {panel === "start" && <StartMenu onClose={closePanel} />}
       {panel === "network" && <NetworkFlyout onClose={closePanel} />}
